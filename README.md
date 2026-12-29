@@ -127,7 +127,7 @@ Every version is on the [releases page](https://github.com/bernmc/shaving-tenths
 ## The first time you open it
 
 - Mac: open the .dmg you downloaded and drag Shaving Tenths onto Applications. The first time you open it, your Mac blocks it. Click *"Done"*, open *"System Settings"*, then *"Privacy & Security"*, and click *"Open Anyway"* next to Shaving Tenths. Once only.
-- Windows: run the Setup file. If a blue box says *"Windows protected your PC"*, click *"More info"*, then *"Run anyway"*.
+- Windows: Edge may hold the download back. Point at the file in Edge's Downloads list, click the three dots, *"Keep"*, then the arrow beside *"Delete"*, then *"Keep anyway"*. Run the Setup file. If a blue box says *"Windows protected your PC"*, click *"More info"*, then *"Run anyway"*.
 - The app opens on a welcome card. Click *"Get started"*.
 
 The app checks for a new version when it starts, at most once a day, and offers to update. Nothing about you or your laps is sent. Turn it off in *"Settings"*.
