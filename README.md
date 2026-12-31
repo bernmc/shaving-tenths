@@ -8,9 +8,11 @@
 <a href="https://github.com/bernmc/shaving-tenths/releases/latest/download/Shaving-Tenths-win-setup.exe"><img src="img/download-windows.svg" height="56" alt="Download for Windows"></a>
 </p>
 
-<p align="center">Free. No account. Your laps stay on your computer unless you ask an AI about them.</p>
+<p align="center">No account. Your laps stay on your computer unless you ask an AI about them.</p>
 
 <p align="center">It reads the .vbo files a Racelogic VBOX records, and <a href="#sim-laps">sim laps</a> from Assetto Corsa. <a href="#will-it-read-my-data">Will it read yours?</a></p>
+
+<p align="center"><a href="https://youtu.be/2bcGZ2e2yo8">Watch the overview</a> · <a href="#videos">All videos</a></p>
 
 <p align="center">Your computer may warn you the first time you install, because Apple and Microsoft have not checked the app and I don't feel inclined to make either any richer. <a href="#the-first-time-you-open-it">Here is what to click.</a></p>
 
@@ -24,7 +26,7 @@ The figures come from the two laps. The granny is Claude's.
 
 Shaving Tenths reads the data and video from your track day and tells you where the time went: which corner, how much, and which pedal if your logger records them. The track map, graphs and video from both laps move together.
 
-<p align="center"><a href="#what-you-get">What you get</a> · <a href="#ask-about-your-lap">Ask about your lap</a> · <a href="#pick-who-talks">Pick who talks</a> · <a href="#see-it-for-yourself">See it for yourself</a> · <a href="#without-an-ai">Without an AI</a> · <a href="#will-it-read-my-data">Will it read my data?</a><br><a href="#sim-laps">Sim laps</a> · <a href="#download">Download</a> · <a href="#the-first-time-you-open-it">The first time you open it</a> · <a href="#tell-me-how-it-goes">Tell me how it goes</a> · <a href="#if-you-have-vbo-analyser">If you have VBO Analyser</a> · <a href="#licence-notes">Licence notes</a></p>
+<p align="center"><a href="#what-you-get">What you get</a> · <a href="#ask-about-your-lap">Ask about your lap</a> · <a href="#pick-who-talks">Pick who talks</a> · <a href="#see-it-for-yourself">See it for yourself</a> · <a href="#without-an-ai">Without an AI</a> · <a href="#will-it-read-my-data">Will it read my data?</a><br><a href="#sim-laps">Sim laps</a> · <a href="#videos">Videos</a> · <a href="#download">Download</a> · <a href="#the-first-time-you-open-it">The first time you open it</a> · <a href="#tell-me-how-it-goes">Tell me how it goes</a> · <a href="#if-you-have-vbo-analyser">If you have VBO Analyser</a> · <a href="#licence-notes">Licence notes</a></p>
 
 ## What you get
 
@@ -114,6 +116,14 @@ No laps yet? Click *"Try the sample laps"* when the app opens: two made-up drive
 Shaving Tenths records your Assetto Corsa laps on a Windows PC. That is the original game: Competizione, EVO and iRacing may come in a later build. Switch on *"Record sim laps"*, leave the app open and drive. Your laps appear when you end the session. Nothing is installed in the game. A Mac reads the recordings but can't record. Same graphs, coach and AI as real laps. No video yet.
 
 <p align="center"><img src="img/10-sim-day.png" width="830" alt="The start page on a sim day"><br><em>The "Record sim laps" switch, and the four laps Sam drove with it on.</em></p>
+
+## Videos
+
+- [An overview of the whole app](https://youtu.be/2bcGZ2e2yo8)
+- [Record your sim laps and send them to a mate](https://youtu.be/gglXJA9FFfU)
+- [Sim laps: the teaser](https://youtu.be/LqOFZ9N5UIE)
+
+More to come. [Tell me](#tell-me-how-it-goes) what you want shown.
 
 ## Download
 
