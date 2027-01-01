@@ -10,7 +10,7 @@
 
 <p align="center">No account. Your laps stay on your computer unless you ask an AI about them.</p>
 
-<p align="center">It reads the .vbo files a Racelogic VBOX records, and <a href="#sim-laps">sim laps</a> from Assetto Corsa. <a href="#will-it-read-my-data">Will it read yours?</a></p>
+<p align="center">It reads the .vbo files a Racelogic VBOX records, and <a href="#sim-laps">sim laps</a> from Assetto Corsa, Assetto Corsa Competizione and iRacing. <a href="#will-it-read-my-data">Will it read yours?</a></p>
 
 <p align="center"><a href="https://youtu.be/2bcGZ2e2yo8">Watch the overview</a> · <a href="#videos">All videos</a></p>
 
@@ -34,7 +34,7 @@ Shaving Tenths reads the data and video from your track day and tells you where 
 - **A coach that needs no AI.** One thing to fix next time out. Next session at the same track it tells you whether you did.
 - **Both laps side by side.** Video, track map and graphs in step. Click a corner and everything goes there.
 - **Any circuit.** It finds the corners from the laps you load. So far it has only seen real laps from Queensland Raceway.
-- **Sim laps.** It records Assetto Corsa on a Windows PC as you drive.
+- **Sim laps.** It records Assetto Corsa, Assetto Corsa Competizione and iRacing on a Windows PC as you drive.
 - **Send laps to a mate.** Tick what to send and get one zip.
 - **Four voices.** From plain figures to a pit wall that takes your braking personally.
 
@@ -100,7 +100,7 @@ The app also shows:
 
 ## Will it read my data?
 
-It reads .vbo files from Racelogic VBOX loggers and its sim recordings (.simlap.csv).
+It reads .vbo files from Racelogic VBOX loggers, its sim recordings (.simlap.csv) and iRacing telemetry files (.ibt).
 
 - A .vbo file needs GPS position, speed, heading and a start/finish line set in the logger. Without a start line there are no laps.
 - Throttle, brake and steering show only if your logger records them from the car under these exact names: AccelPedalPosition, BrakePressure and SignedAngle. Other names are not read yet. Speed is read as km/h and brake pressure as bar. Without the three you still get lap times, speed, line, corners and the track walk, and the app says what was not recorded.
@@ -113,7 +113,7 @@ No laps yet? Click *"Try the sample laps"* when the app opens: two made-up drive
 
 ## Sim laps
 
-Shaving Tenths records your Assetto Corsa laps on a Windows PC. That is the original game: Competizione, EVO and iRacing may come in a later build. Switch on *"Record sim laps"*, leave the app open and drive. Your laps appear when you end the session. Nothing is installed in the game. A Mac reads the recordings but can't record. Same graphs, coach and AI as real laps. No video yet.
+Shaving Tenths records your Assetto Corsa, Assetto Corsa Competizione and iRacing laps on a Windows PC. Assetto Corsa EVO may come in a later build. Switch on *"Record sim laps"*, leave the app open and drive. Your laps appear when you end the session, or in iRacing when you get out of the car. Nothing is installed in the game. A Mac reads the recordings but can't record. Same graphs, coach and AI as real laps. No video yet.
 
 <p align="center"><img src="img/10-sim-day.png" width="830" alt="The start page on a sim day"><br><em>The "Record sim laps" switch, and the four laps Sam drove with it on.</em></p>
 
@@ -151,7 +151,7 @@ Built for a few mates who do track days together. It has only seen our cars and 
 - what you wish it did
 - which sim you want next
 
-[Write to me here](https://github.com/bernmc/shaving-tenths/issues). You need a free GitHub account, and anyone can read what you post. Say which car, VBOX or sim, and track, and what happened. A screenshot helps.
+[Write to me here](https://github.com/bernmc/shaving-tenths/issues) or leave a comment on the [YouTube videos](#videos). I read them all. Writing here needs a free GitHub account, and anyone can read what you post. Say which car, VBOX or sim, and track, and what happened. A screenshot helps.
 
 ## If you have VBO Analyser
 
